@@ -1,1 +1,1 @@
-Message from main branch
+Combined message from main and feature-greeting
